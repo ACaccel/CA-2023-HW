@@ -1,0 +1,13 @@
+cad16,cad17,cad20,cad21,cad23,cad27,cad29,cad30,cad31,cad33,cad34,cad38,cad39,cad40
+
+ssh -X cad
+cad6808910
+
+cd final_project/01_RTL/
+source /usr/cad/synopsys/cshrc
+source /usr/spring_soft/CIC/verdi.cshrc
+rm -rf simv* csrc*
+source 01_run.sh I2
+nWave &
+
+rm -rf simv* csrc*
